@@ -1,10 +1,10 @@
 # Exp-11: Design and Simulation of Three Enterprise Network Topologies Using Cisco Packet Tracer
 
-# AIM
+## AIM
 
 To design, configure, and simulate three different enterprise network topologies using Cisco Packet Tracer, each consisting of at least 30 network nodes. The objective is to implement IP addressing, subnetting, VLAN segmentation, inter-VLAN routing, static routing, and connectivity verification.
 
-# ALGORITHM:
+## ALGORITHM:
 
 *Start Cisco Packet Tracer.
 
@@ -32,7 +32,7 @@ To design, configure, and simulate three different enterprise network topologies
 
 *Prepare the final network documentation.
 
-# Case Study PDF:
+## Case Study PDF:
 
 
 [Enterprise_Network_Design_Case_Study_Deepika_D.pdf](https://github.com/user-attachments/files/36316148/Enterprise_Network_Design_Case_Study_Deepika_D.pdf)
